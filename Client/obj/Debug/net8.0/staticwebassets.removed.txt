@@ -1,0 +1,3 @@
+C:\Users\Hp\source\repos\Backend\HPlusSport.api\HPlusSport.api\wwwroot\index.html
+C:\Users\Hp\source\repos\Backend\HPlusSport.api\HPlusSport.api\wwwroot\style.css
+C:\Users\Hp\source\repos\Backend\HPlusSport.api\HPlusSport.api\wwwroot\app.js
